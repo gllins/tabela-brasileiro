@@ -18,8 +18,8 @@ Projeto web simples que simula a tabela do Campeonato Brasileiro, permitindo reg
 
 - Destaque visual por cores:
   - 🔵 Libertadores (top 4)
-  - 🟠 Qualificatórias
-  - 🟢 Sudamericana
+  - 🟠 Pré-Libertadores
+  - 🟢 Sul-Americana
   - 🔴 Rebaixamento (últimos 4)
 
 - Painel de registro de partidas:
@@ -51,7 +51,8 @@ Projeto web simples que simula a tabela do Campeonato Brasileiro, permitindo reg
 ## Como executar
 
 1. Baixe ou clone o repositório
-2. Abra o arquivo `.html` em qualquer navegador
-- Implementar rodadas completas do campeonato
+2. Abra o arquivo `index.html` em qualquer navegador
 
----
+## Melhorias futuras
+
+- Implementar rodadas completas do campeonato

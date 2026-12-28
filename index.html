@@ -335,6 +335,7 @@
 
     const ranking = Object.entries(tabela).sort((a, b) =>
         b[1].pts - a[1].pts ||
+        b[1].v - a[1].v ||
         (b[1].gp - b[1].gc) - (a[1].gp - a[1].gc) ||
         b[1].gp - a[1].gp
     );
